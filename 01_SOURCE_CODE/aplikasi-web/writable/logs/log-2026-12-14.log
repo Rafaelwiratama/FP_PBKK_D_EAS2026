@@ -1,0 +1,587 @@
+CRITICAL - 2026-12-14 18:59:51 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: /]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:00:03 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: /]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:00:03 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: favicon.ico]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:00:31 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: /]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:00:32 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: favicon.ico]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:00:32 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: /]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:00:32 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: favicon.ico]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:03:27 --> ErrorException: Undefined property: Config\App::$permittedURIChars
+[Method: CLI, Route: routes]
+in SYSTEMPATH\Router\Router.php on line 158.
+ 1 SYSTEMPATH\Router\Router.php(158): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: Config\\App::$permittedURIChars', 'C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\vendor\\codeigniter4\\framework\\system\\Router\\Router.php', 158)
+ 2 SYSTEMPATH\Commands\Utilities\Routes\FilterCollector.php(165): CodeIgniter\Router\Router->__construct(Object(CodeIgniter\Router\RouteCollection), Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 SYSTEMPATH\Commands\Utilities\Routes\FilterCollector.php(71): CodeIgniter\Commands\Utilities\Routes\FilterCollector->createRouter(Object(CodeIgniter\HTTP\IncomingRequest))
+ 4 SYSTEMPATH\Commands\Utilities\Routes.php(120): CodeIgniter\Commands\Utilities\Routes\FilterCollector->get('GET', '/')
+ 5 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Utilities\Routes->run([])
+ 6 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('routes', [])
+ 7 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 9 ROOTPATH\spark(12): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-12-14 19:05:14 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'komikverse_db' in C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'komikverse_db', 3306, '', 0)
+#1 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT `komik`....', Array, false)
+#4 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\app\Models\KomikModel.php(35): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\app\Controllers\KatalogController.php(19): App\Models\KomikModel->getKomikWithGenre(NULL, NULL)
+#8 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\KatalogController->index()
+#9 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KatalogController))
+#10 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\public\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\rival\\...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'komikverse_db' in C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT `komik`....', Array, false)
+#3 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\app\Models\KomikModel.php(35): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\app\Controllers\KatalogController.php(19): App\Models\KomikModel->getKomikWithGenre(NULL, NULL)
+#7 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\KatalogController->index()
+#8 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KatalogController))
+#9 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\public\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\rival\\...')
+#14 {main}
+CRITICAL - 2026-12-14 19:05:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'komikverse_db'
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT `komik`.*, `genres`.`nama_genre`
+FROM `komik`
+LEFT JOIN `genres` ON `genres`.`id` = `komik`.`genre_id`
+ORDER BY `komik`.`created_at` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\KomikModel.php(35): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\KatalogController.php(19): App\Models\KomikModel->getKomikWithGenre(null, null)
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\KatalogController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KatalogController))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:08:38 --> CodeIgniter\Session\Exceptions\SessionException: Session: Configured save path "C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\writable\session" is not writable by the PHP process.
+[Method: GET, Route: /]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 100.
+ 1 SYSTEMPATH\Session\Handlers\FileHandler.php(100): CodeIgniter\Session\Exceptions\SessionException::forWriteProtectedSavePath('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session')
+ 2 [internal function]: CodeIgniter\Session\Handlers\FileHandler->open('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(629): session_start()
+ 4 SYSTEMPATH\Session\Session.php(130): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(714): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 7 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 8 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 9 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+10 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+11 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+12 SYSTEMPATH\Common.php(1068): service('session')
+13 APPPATH\Views\layouts\public.php(25): session()
+14 SYSTEMPATH\View\View.php(238): include('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\app\\Views\\layouts\\public.php')
+15 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+16 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/public', [], true)
+17 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('katalog/index', [], true)
+18 APPPATH\Controllers\KatalogController.php(17): view('katalog/index', [...])
+19 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\KatalogController->index()
+20 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KatalogController))
+21 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+22 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+23 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+24 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+25 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:08:40 --> CodeIgniter\Session\Exceptions\SessionException: Session: Configured save path "C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\writable\session" is not writable by the PHP process.
+[Method: GET, Route: /]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 100.
+ 1 SYSTEMPATH\Session\Handlers\FileHandler.php(100): CodeIgniter\Session\Exceptions\SessionException::forWriteProtectedSavePath('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session')
+ 2 [internal function]: CodeIgniter\Session\Handlers\FileHandler->open('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(629): session_start()
+ 4 SYSTEMPATH\Session\Session.php(130): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(714): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 7 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 8 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 9 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+10 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+11 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+12 SYSTEMPATH\Common.php(1068): service('session')
+13 APPPATH\Views\layouts\public.php(25): session()
+14 SYSTEMPATH\View\View.php(238): include('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\app\\Views\\layouts\\public.php')
+15 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+16 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/public', [], true)
+17 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('katalog/index', [], true)
+18 APPPATH\Controllers\KatalogController.php(17): view('katalog/index', [...])
+19 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\KatalogController->index()
+20 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KatalogController))
+21 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+22 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+23 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+24 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+25 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:09:09 --> CodeIgniter\Session\Exceptions\SessionException: Session: Configured save path "C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\writable\session" is not writable by the PHP process.
+[Method: GET, Route: /]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 100.
+ 1 SYSTEMPATH\Session\Handlers\FileHandler.php(100): CodeIgniter\Session\Exceptions\SessionException::forWriteProtectedSavePath('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session')
+ 2 [internal function]: CodeIgniter\Session\Handlers\FileHandler->open('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(629): session_start()
+ 4 SYSTEMPATH\Session\Session.php(130): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(714): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 7 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 8 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 9 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+10 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+11 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+12 SYSTEMPATH\Common.php(1068): service('session')
+13 APPPATH\Views\layouts\public.php(25): session()
+14 SYSTEMPATH\View\View.php(238): include('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\app\\Views\\layouts\\public.php')
+15 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+16 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/public', [], true)
+17 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('katalog/index', [], true)
+18 APPPATH\Controllers\KatalogController.php(17): view('katalog/index', [...])
+19 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\KatalogController->index()
+20 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KatalogController))
+21 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+22 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+23 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+24 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+25 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:09:50 --> CodeIgniter\Session\Exceptions\SessionException: Session: Configured save path "C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\writable\session" is not writable by the PHP process.
+[Method: GET, Route: /]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 100.
+ 1 SYSTEMPATH\Session\Handlers\FileHandler.php(100): CodeIgniter\Session\Exceptions\SessionException::forWriteProtectedSavePath('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session')
+ 2 [internal function]: CodeIgniter\Session\Handlers\FileHandler->open('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(629): session_start()
+ 4 SYSTEMPATH\Session\Session.php(130): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(714): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 7 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 8 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 9 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+10 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+11 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+12 SYSTEMPATH\Common.php(1068): service('session')
+13 APPPATH\Views\layouts\public.php(25): session()
+14 SYSTEMPATH\View\View.php(238): include('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\app\\Views\\layouts\\public.php')
+15 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+16 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/public', [], true)
+17 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('katalog/index', [], true)
+18 APPPATH\Controllers\KatalogController.php(17): view('katalog/index', [...])
+19 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\KatalogController->index()
+20 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KatalogController))
+21 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+22 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+23 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+24 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+25 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+CRITICAL - 2026-12-14 19:10:00 --> CodeIgniter\Session\Exceptions\SessionException: Session: Configured save path "C:\Users\rival\OneDrive\Documents\PBKK\eas\FINAL_PROJECT_WEB_FRAMEWORK\01_SOURCE_CODE\aplikasi-web\writable\session" is not writable by the PHP process.
+[Method: GET, Route: /]
+in SYSTEMPATH\Session\Handlers\FileHandler.php on line 100.
+ 1 SYSTEMPATH\Session\Handlers\FileHandler.php(100): CodeIgniter\Session\Exceptions\SessionException::forWriteProtectedSavePath('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session')
+ 2 [internal function]: CodeIgniter\Session\Handlers\FileHandler->open('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\writable\\session', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(629): session_start()
+ 4 SYSTEMPATH\Session\Session.php(130): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(714): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 7 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 8 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 9 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::session()
+10 SYSTEMPATH\Config\BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('session', [])
+11 SYSTEMPATH\Common.php(1095): CodeIgniter\Config\BaseService::get('session')
+12 SYSTEMPATH\Common.php(1068): service('session')
+13 APPPATH\Views\layouts\public.php(25): session()
+14 SYSTEMPATH\View\View.php(238): include('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\app\\Views\\layouts\\public.php')
+15 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+16 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/public', [], true)
+17 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('katalog/index', [], true)
+18 APPPATH\Controllers\KatalogController.php(17): view('katalog/index', [...])
+19 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\KatalogController->index()
+20 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KatalogController))
+21 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+22 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+23 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+24 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+25 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\eas\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+DEBUG - 2026-12-14 19:13:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:13:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:13:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:16:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:16:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 19:16:59 --> CSRF token verified.
+DEBUG - 2026-12-14 19:16:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:17:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:17:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 19:17:21 --> CSRF token verified.
+DEBUG - 2026-12-14 19:17:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:17:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:17:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:17:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:22:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 19:22:49 --> CSRF token verified.
+DEBUG - 2026-12-14 19:22:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:22:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:23:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:23:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:23:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:23:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:23:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:24:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:24:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:24:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:24:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:24:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:27:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:27:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 19:28:01 --> CSRF token verified.
+DEBUG - 2026-12-14 19:28:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:28:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 19:29:02 --> CSRF token verified.
+DEBUG - 2026-12-14 19:29:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:29:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 19:29:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 20:00:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 20:00:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 20:04:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 20:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 20:04:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:11:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:11:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:11:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:12:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:12:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:12:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:12:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:13:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:14:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:14:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:14:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:14:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:17:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:17:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:18:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:18:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:18:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:18:27 --> CSRF token verified.
+DEBUG - 2026-12-14 21:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:18:36 --> CSRF token verified.
+DEBUG - 2026-12-14 21:18:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:18:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:19:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:19:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:19:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:19:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:19:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:19:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:19:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:23:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:23:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:23:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:23:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:23:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:24:09 --> CSRF token verified.
+DEBUG - 2026-12-14 21:24:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:25:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:26:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:26:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:26:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:26:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:26:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:26:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:26:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:27:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:27:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:27:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:27:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:27:36 --> CSRF token verified.
+DEBUG - 2026-12-14 21:27:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:27:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:27:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:27:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:28:49 --> CSRF token verified.
+DEBUG - 2026-12-14 21:28:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:28:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:28:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:28:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:28:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:29:01 --> CSRF token verified.
+DEBUG - 2026-12-14 21:29:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:29:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:29:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:29:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:29:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:29:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:29:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:30:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:30:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:30:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:30:44 --> CSRF token verified.
+DEBUG - 2026-12-14 21:30:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:30:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:40:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:40:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:40:33 --> CSRF token verified.
+DEBUG - 2026-12-14 21:40:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:40:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:40:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:40:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:40:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:41:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:41:11 --> CSRF token verified.
+DEBUG - 2026-12-14 21:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:41:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:41:13 --> CSRF token verified.
+DEBUG - 2026-12-14 21:41:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:50:32 --> CSRF token verified.
+DEBUG - 2026-12-14 21:50:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:50:34 --> CSRF token verified.
+DEBUG - 2026-12-14 21:50:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:50:35 --> CSRF token verified.
+DEBUG - 2026-12-14 21:50:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-14 21:50:37 --> CodeIgniter\Security\Exceptions\SecurityException: The action you requested is not allowed.
+[Method: POST, Route: peminjaman/setujui/6]
+in SYSTEMPATH\Security\Security.php on line 257.
+ 1 SYSTEMPATH\Security\Security.php(257): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH\Filters\CSRF.php(51): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 SYSTEMPATH\Filters\Filters.php(242): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 5 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('peminjaman/setujui/6', 'before')
+ 6 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(14): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\OneDrive\\Documents\\PBKK\\FINAL_PROJECT_WEB_FRAMEWORK\\01_SOURCE_CODE\\aplikasi-web\\public\\index.php')
+DEBUG - 2026-12-14 21:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:50:37 --> CSRF token verified.
+DEBUG - 2026-12-14 21:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:50:38 --> CSRF token verified.
+DEBUG - 2026-12-14 21:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:50:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:51:03 --> CSRF token verified.
+DEBUG - 2026-12-14 21:51:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:51:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:51:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:51:25 --> CSRF token verified.
+DEBUG - 2026-12-14 21:51:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:51:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:51:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:51:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:52:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:52:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:52:21 --> CSRF token verified.
+DEBUG - 2026-12-14 21:52:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:52:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:52:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:52:35 --> CSRF token verified.
+DEBUG - 2026-12-14 21:52:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:52:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:52:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:53:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:53:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 21:53:30 --> CSRF token verified.
+DEBUG - 2026-12-14 21:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:53:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:53:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:53:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 21:55:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:00:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:00:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:05:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:05:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:05:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:05:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 22:05:36 --> CSRF token verified.
+DEBUG - 2026-12-14 22:05:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:05:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:06:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:07:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:07:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:07:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:07:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:07:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:08:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:10:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:10:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:10:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:10:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:11:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:14:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:14:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:14:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:14:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:14:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 22:14:56 --> CSRF token verified.
+DEBUG - 2026-12-14 22:14:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:14:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:14:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 22:15:12 --> CSRF token verified.
+DEBUG - 2026-12-14 22:15:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 22:15:17 --> CSRF token verified.
+DEBUG - 2026-12-14 22:15:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-14 22:15:20 --> CSRF token verified.
+DEBUG - 2026-12-14 22:15:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-14 22:15:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
