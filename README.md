@@ -2,6 +2,9 @@
 
 **KOMIKVERSE** adalah aplikasi web sistem informasi perpustakaan khusus koleksi buku komik (adaptasi dari tema **LIBRARYKU**) yang dibangun menggunakan **CodeIgniter 4**, **Bootstrap 5**, **Chart.js**, dan **MySQL** untuk memenuhi tugas **Final Project Web Framework (Project Based Learning)**.
 
+## Deploy Website
+http://kom1kverse.infinityfreeapp.com/dashboard
+
 ## Fitur Utama
 - **Front End Katalog Publik Interaktif**: Panel navigasi kiri *auto-expand* saat hover (gaya Chrome) dengan tombol pin, carousel **Hot Comics**, pencarian judul/penulis/penerbit, filter cepat (*Hot Only*, *Stok Tersedia*, *Rilis 2026*, genre), **Komik Acak** (`/katalog/random`), pengurutan, switch tampilan **Grid / List**, serta 39 koleksi komik ber-cover asli.
 - **Authentication & Role Authorization (3 Peran)**: Login, Registrasi Anggota, Logout, proteksi CSRF, serta pembatasan hak akses (`admin`, `petugas`, `anggota`) melalui `AuthFilter` dan `RoleFilter`.
